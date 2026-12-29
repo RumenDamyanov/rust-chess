@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Collect CI coverage with tarpaulin's LLVM engine. The default ptrace engine fails on the GitHub runner.
 - Satisfy Rust 1.100 Clippy: `needless_bool` in square-attack detection and `needless_range_loop` in insufficient-material detection.
 
 ## [0.2.1] - 2026-10-29

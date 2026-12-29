@@ -37,7 +37,9 @@ jobs:
           tool: cargo-tarpaulin
 
       - name: Tests with coverage
-        run: cargo tarpaulin --all-features --out xml --output-dir coverage/
+        # Linux x86_64 defaults to ptrace, which fails while launching tests
+        # on the GitHub runner. LLVM coverage does not need ptrace.
+        run: cargo tarpaulin --engine llvm --all-features --out xml --output-dir coverage/
 
       - name: Upload coverage to Codecov
         uses: codecov/codecov-action@v7

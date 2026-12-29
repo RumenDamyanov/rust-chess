@@ -83,7 +83,7 @@ cargo clippy --all-targets --all-features -- -D warnings
 
 ```bash
 # Generate coverage report (needs cargo-tarpaulin)
-cargo tarpaulin --out html --output-dir coverage/
+cargo tarpaulin --engine llvm --out html --output-dir coverage/
 ```
 
 ### Security Audit

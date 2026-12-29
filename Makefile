@@ -34,7 +34,7 @@ fmt-check: ## Check code formatting
 check: fmt-check lint test ## Run all checks (format, lint, test)
 
 coverage: ## Generate coverage report
-	cargo tarpaulin --out html --output-dir coverage/
+	cargo tarpaulin --engine llvm --out html --output-dir coverage/
 	@echo "Coverage report: coverage/tarpaulin-report.html"
 
 audit: ## Audit dependencies for vulnerabilities
